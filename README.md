@@ -27,10 +27,10 @@ Bài tập thực hành **Phân tích cảm xúc (Sentiment Analysis)** sử d�
 ```text
 Practise3_DeepLearning/
 ├── src/
-│   ├── config.py         # [Thành viên 1] Cấu hình model, câu mẫu, MAX_LENGTH, DEVICE
-│   ├── preprocessing.py  # [Thành viên 1] Tải tokenizer và tokenize câu mẫu
-│   ├── model.py          # [Thành viên 2] Tải model pre-trained và dự đoán cảm xúc
-│   └── main.py           # [Thành viên 2] Điểm chạy chính của chương trình
+│   ├── config.py         # [Hải Nam] Cấu hình model, câu mẫu, MAX_LENGTH, DEVICE
+│   ├── preprocessing.py  # [Hải Nam] Tải tokenizer và tokenize câu mẫu
+│   ├── model.py          # [Hoàng Anh] Tải model pre-trained và dự đoán cảm xúc
+│   └── main.py           # [Hoàng Anh] Điểm chạy chính của chương trình
 ├── .gitignore            # Loại trừ venv/, __pycache__/, file hệ thống...
 ├── requirements.txt      # Danh sách thư viện và phiên bản (Python 3.15.2)
 └── README.md             # Tài liệu hướng dẫn dự án
