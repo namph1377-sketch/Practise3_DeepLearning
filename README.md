@@ -17,8 +17,8 @@ Bài tập thực hành **Phân tích cảm xúc (Sentiment Analysis)** sử d�
 
 | Thành viên | Vai trò & Nhiệm vụ | File phụ trách |
 | :--- | :--- | :--- |
-| **Thành viên 1** (`namph1377-sketch`) | Thiết lập môi trường (`venv`), quản lý thư viện phụ thuộc, cấu hình tham số, xây dựng module tokenize câu mẫu và viết tài liệu dự án | `.gitignore`, `requirements.txt`, `README.md`, `src/config.py`, `src/preprocessing.py` |
-| **Thành viên 2** *(chưa cập nhật)* | Xây dựng lớp mô hình Sentiment Analysis pre-trained, tích hợp luồng chạy chính và kiểm thử kết quả | `src/model.py`, `src/main.py` |
+| **Hải Nam** | Thiết lập môi trường (`venv`), quản lý thư viện phụ thuộc, cấu hình tham số, xây dựng module tokenize câu mẫu và viết tài liệu dự án | `.gitignore`, `requirements.txt`, `README.md`, `src/config.py`, `src/preprocessing.py` |
+| **Hoàng Anh** | Xây dựng lớp mô hình Sentiment Analysis pre-trained, tích hợp luồng chạy chính và kiểm thử kết quả | `src/model.py`, `src/main.py` |
 
 ---
 
@@ -87,9 +87,9 @@ python -c "import transformers, torch; print('transformers:', transformers.__ver
 
 ---
 
-## Giao diện kết nối giữa các module (dành cho Thành viên 2)
+## Giao diện kết nối giữa các module (dành cho Hoàng Anh)
 
-Thành viên 1 đã hoàn thiện sẵn `src/config.py` và `src/preprocessing.py` với các thành phần sau:
+Hải Nam đã hoàn thiện sẵn `src/config.py` và `src/preprocessing.py` với các thành phần sau:
 
 ### 1. `src/config.py`
 - `MODEL_NAME`: `"distilbert/distilbert-base-uncased-finetuned-sst-2-english"`
