@@ -27,10 +27,10 @@ Bài tập thực hành **Phân tích cảm xúc (Sentiment Analysis)** sử d�
 ```text
 Practise3_DeepLearning/
 ├── src/
-│   ├── config.py         # [Thành viên 1] Cấu hình model, câu mẫu, MAX_LENGTH, DEVICE
-│   ├── preprocessing.py  # [Thành viên 1] Tải tokenizer và tokenize câu mẫu
-│   ├── model.py          # [Thành viên 2] Tải model pre-trained và dự đoán cảm xúc
-│   └── main.py           # [Thành viên 2] Điểm chạy chính của chương trình
+│   ├── config.py         # [Hải Nam] Cấu hình model, câu mẫu, MAX_LENGTH, DEVICE
+│   ├── preprocessing.py  # [Hải Nam] Tải tokenizer và tokenize câu mẫu
+│   ├── model.py          # [Hoàng Anh] Tải model pre-trained và dự đoán cảm xúc
+│   └── main.py           # [Hoàng Anh] Điểm chạy chính của chương trình
 ├── .gitignore            # Loại trừ venv/, __pycache__/, file hệ thống...
 ├── requirements.txt      # Danh sách thư viện và phiên bản (Python 3.15.2)
 └── README.md             # Tài liệu hướng dẫn dự án
@@ -101,7 +101,7 @@ Hải Nam đã hoàn thiện sẵn `src/config.py` và `src/preprocessing.py` v�
 - `load_tokenizer()`: Khởi tạo và trả về `AutoTokenizer` tương ứng với `MODEL_NAME`.
 - `tokenize_texts(tokenizer, sentences)`: Tokenize câu (hoặc danh sách câu) với `return_tensors="pt"`, `padding=True`, `truncation=True`, `max_length=MAX_LENGTH`; trả về dict tensor gồm `input_ids` và `attention_mask`.
 
-### 3. Quy ước triển khai tiếp cho Thành viên 2
+### 3. Quy ước triển khai tiếp cho Hoàng Anh
 - **`src/model.py`**: Xây dựng lớp `SentimentAnalyzer(model_name=MODEL_NAME)` dùng `AutoModelForSequenceClassification`, có phương thức `predict(inputs)` nhận đầu ra từ `tokenize_texts` và trả về `(labels, scores)`.
 - **`src/main.py`**: Gọi `load_tokenizer()`, `tokenize_texts(tokenizer, SAMPLE_SENTENCE)` (in kết quả tokenization gồm `tokens`, `input_ids`, `attention_mask`), sau đó gọi `SentimentAnalyzer` để dự đoán và in nhãn cảm xúc + độ tin cậy.
 
